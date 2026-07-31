@@ -1,0 +1,52 @@
+[
+  {
+    "question": "Which language is used to develop Flutter applications?",
+    "options": [
+      "Java",
+      "Dart",
+      "Python",
+      "C++"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which keyword is used to create a class in Dart?",
+    "options": [
+      "object",
+      "class",
+      "new",
+      "struct"
+    ],
+    "answer": 1
+  },
+  {
+    "question": "Which company developed Flutter?",
+    "options": [
+      "Microsoft",
+      "Apple",
+      "Google",
+      "Meta"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which symbol is used to import a library in Dart?",
+    "options": [
+      "#include",
+      "using",
+      "import",
+      "package"
+    ],
+    "answer": 2
+  },
+  {
+    "question": "Which function is the entry point of every Dart program?",
+    "options": [
+      "start()",
+      "run()",
+      "main()",
+      "execute()"
+    ],
+    "answer": 2
+  }
+]
